@@ -25,9 +25,9 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 * Key matrix diodes
 * B.Cu and F.cu GND copper plane
 
-<img width="730" height="460" alt="image" src="https://github.com/user-attachments/assets/1196515a-bdaf-4ff4-bec0-f8460aa402ce" />
+<img width="776" height="532" alt="image" src="https://github.com/user-attachments/assets/86da1cf4-7d34-4084-b282-96231f207304" />
 
-<img width="802" height="478" alt="image" src="https://github.com/user-attachments/assets/01a05198-72c6-4a04-ad8f-c4560a25016d" />
+<img width="688" height="454" alt="image" src="https://github.com/user-attachments/assets/6b4feca0-ae93-4820-8ff6-2f453a8130e6" />
 
 <img width="608" height="488" alt="image" src="https://github.com/user-attachments/assets/f15777e2-d4e6-448f-aaf5-2656a5390761" />
 
