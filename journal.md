@@ -1,13 +1,12 @@
 ---
 title: "SplitKB"
 github: "https://github.com/KRYPT0S2/ScrappyKB"
-description: "A custom 68-key wireless split keyboard made with Ergogen, KiCad, Fusion 360, and KMK firmware."
+description: "Split keyboard from following the guide"
 created_at: "2026-11-07"
-total_time: "29h 54m"
+total_time: "37h 24m"
 ---
 
 # November 8, 2026: Just followed the tutorial for a bit
-<!-- fabricate:entry 2384 -->
 
 Well, as the title says, i followed the tutorial but am thinking of changing it a bit, majorly because i want more keys, and also want to learn ergogen (i will also most probably change the microcontroller for more keys). i also landed on using KMK firmware because it is relatively easier to use along with me already knowing the basics of it.
 
@@ -15,8 +14,7 @@ Well, as the title says, i followed the tutorial but am thinking of changing it 
 
 **Total time spent: 3h**
 
-# November 8, 2026 (entry 2): Wiring, getting it wrong, rewiring
-<!-- fabricate:entry 2397 -->
+# November 8, 2026: Wiring, getting it wrong, rewiring
 
 I looked up how to make the PCB reversible because ordering one 5 pack of PCBs from JLCPCB that works for both the left and right halves is wayyy cheaper than ordering two separate boards. I wrote the layout in Ergogen, generated the PCB, opened it in KiCad, and wired it up.
 
@@ -28,7 +26,6 @@ When I ran DRC, it threw 68 errors (Two for every switch) because I forgot that 
 **Total time spent: 6h 30m**
 
 # November 9, 2026: Fill zones and wiring
-<!-- fabricate:entry 2475 -->
 
 Once the key matrix was finally done, I added the on/off switch and battery connections. I placed an MSK12C02-HB slide switch and two battery pads so each half can run off a 3.7V 300mah LiPo battery and be turned completely off when I'm not using it. Then I poured GND copper fill zones across the front and back of the PCB so all the ground pins connect cleanly, and started setting up Fusion 360 to make the case.
 
@@ -37,8 +34,7 @@ Once the key matrix was finally done, I added the on/off switch and battery conn
 
 **Total time spent: 1h**
 
-# November 9, 2026 (entry 2): Mounting holes, PC crshing
-<!-- fabricate:entry 2476 -->
+# November 9, 2026: Mounting holes, PC crshing
 
 I added four M2 mounting holes around the edges of the PCB in KiCad and exported the board shape into Fusion 360. While trying to extrude the case walls directly from the imported board faces, well it crashed Fusion 360 before I could save TT, so I had to start over. Atleast i finally finished the case
 
@@ -47,7 +43,6 @@ I added four M2 mounting holes around the edges of the PCB in KiCad and exported
 **Total time spent: 30m**
 
 # November 10, 2026: CADding
-<!-- fabricate:entry 2551 -->
 
 After restarting the sketch, I modeled tray case for the left half, cutouts for the USB C port and power switch, and 1.8mm screw standoffs so the screws can thread into the plastic. I also designed a 1.5mm switch plate with 5mm spacers, then mirrored the whole case and plate for the right half. At the same time, I started checking local Indian stores for parts so I wouldn't get hit with crazy taxes TT.
 
@@ -55,8 +50,7 @@ After restarting the sketch, I modeled tray case for the left half, cutouts for 
 
 **Total time spent: 7h**
 
-# November 10, 2026 (entry 2): Finished the carts
-<!-- fabricate:entry 2553 -->
+# November 10, 2026: Finished the carts
 
 I finished picking out all the parts across a few different sites to keep the total cost low and make sure everything was actually in stock. I got the Pro Micro nRF52840 boards, 1N4148 diodes, header strips, slide switches, and M2 screws from Robu.in, the Gateron switches and blank XDA keycaps from Meckeys.com, the 3.7V 300mAh LiPo batteries from ElectronicsComp.com (i couldnt find one that fits it anywhere else), and the PCBs from JLCPCB.com.
 
@@ -67,8 +61,7 @@ I finished picking out all the parts across a few different sites to keep the to
 
 **Total time spent: 1h**
 
-# November 10, 2026 (entry 3): Made Readme, coded firmware
-<!-- fabricate:entry 2556 -->
+# November 10, 2026: Made Readme, coded firmware
 
 I set up the KMK firmware (code.py and boot.py) for wireless Bluetooth split mode between the two MCU boards, (i forgot it all since the last time i learned to make a macropad TT). I also put together the GitHub repo and wrote the first version of the readme with the parts list and build info.
 
@@ -77,7 +70,6 @@ I set up the KMK firmware (code.py and boot.py) for wireless Bluetooth split mod
 **Total time spent: 2h**
 
 # November 14, 2026: Placeholder entry for time spent in the github setup
-<!-- fabricate:entry 2988 -->
 
 I spent an hour fixing git login issues on Windows (well atleast i learned something), organizing the repo into clean folders (Kicad/, CAD/, firmware/, and images/)(i later realized that i could just paste in images and hance there is no images folder), and recovering my README and journal files from an older git commit after force pushing accidentally wiped them.
 
@@ -86,7 +78,6 @@ I spent an hour fixing git login issues on Windows (well atleast i learned somet
 **Total time spent: 1h**
 
 # November 21, 2026: Added BOM.CSV, schematic, Assembly CAD, and polish in readme
-<!-- fabricate:entry 3577 -->
 
 Since Ergogen skips the schematic step and only generates the PCB, I manually drew the full schematic in KiCad (scrappy_pcb2.kicad_sch) with all 34 switches, 34 diodes, the Pro Micro headers, battery pins and power switch. I also made a BOM.csv file with the verified total cost (₹7,037.23), added an intro paragraph to README.md explaining why I built the board, and started putting the switches and keycaps into the Fusion 360 case assembly.
 
@@ -94,8 +85,7 @@ Since Ergogen skips the schematic step and only generates the PCB, I manually dr
 
 **Total time spent: 3h 30m**
 
-# November 21, 2026 (entry 2): Im dumb TT
-<!-- fabricate:entry 3590 -->
+# November 21, 2026: Im dumb TT
 
 While putting the full keyboard assembly together in Fusion 360, I realized the keycap models I imported were super high-poly triangle meshes instead of normal solid bodies. Every time I tried converting or duplicating all 68 keycaps and switches across both halves, Fusion 360 froze and crashed my PC multiple times TT.
 
@@ -103,8 +93,7 @@ While putting the full keyboard assembly together in Fusion 360, I realized the 
 
 **Total time spent: 2h**
 
-# November 21, 2026 (entry 3): Just made it a .stl file
-<!-- fabricate:entry 3598 -->
+# November 21, 2026: Just made it a .stl file
 
 Because converting the high-poly keycap meshes into solid STEP bodies made the file balloon to like 1.2 gigs and completely froze my pc, I just exported the full combined assembly as a 54 MB STL (Assembeled.stl) so I could still check that all the keycaps fit inside the case walls without hitting anything.
 
@@ -113,7 +102,6 @@ Because converting the high-poly keycap meshes into solid STEP bodies made the f
 **Total time spent: 18m**
 
 # November 25, 2026: Clarification on Assembeled CAD model
-<!-- fabricate:entry 3874 -->
 
 I double-checked all the CAD files in the repo and confirmed that the combined case and keycap assembly is saved with all the other files (since exporting the model into one STEP file hits 1.2 GB and exceeds GitHub's file limits i exported it as a .stl file). I also checked the switch plate fit one more time so everything is ready for review.
 
@@ -124,11 +112,32 @@ I double-checked all the CAD files in the repo and confirmed that the combined c
 **Total time spent: 6m**
 
 # November 26, 2026: So i detailed the readme, journal and updated the BOM
-<!-- fabricate:entry 3934 -->
 
 ![](https://fabricate.hackclub-assets.com/a8e14fd124f132066cd5f9ff4e6da730283423798a00787394cec929dddc6aba/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/2dcaaca0b55e00cde409c2b42a85eeecb9141d7411c49bd037efe411d958405c/image-png/image.png)
 Some prices increased since the last time i made the BOM, so i updated it along with updating the case for the to fit more smoothly and cleanly with the case, also updated the Readme and journal as asked for after the review
 Also found a way to make an Assembeled step file, i just expored the .stl file as an step file along with adding a completed .f3d file
+
+**Total time spent: 2h**
+
+# November 26, 2026: omfg im so tired TT
+
+Alright so first i attempted to fix the simple error of the assembeled.step file not showing any 3d model due to it not exporting Meshes from assembeled.stl, which lead me to delete all the complex keycaps and switches, then look for 3 pin switches which are relatively low poly, then i added them one by one, then the same for low poly switches, after which fusion crashed, and i had to do it all over again, Then i realized the case was a bit wrong for the MCU and switch, i then spent wayy too long trying to figure out how to fix it
+
+![](https://fabricate.hackclub-assets.com/3b82d2aa3b64baab812dc4377dfcbe2babe88f557e7e656ccdafa20ce1ab6d2e/image-png/image.png)
+ 
+After about an hour of just trying everything, i realized i could press Q to push/pull the faces. No further comment
+![](https://fabricate.hackclub-assets.com/f64e123ec34fbecbecacbdbab8e4681ff294b52c28f39cdc4e63b06922f9e388/image-png/image.png)
+ 
+
+alright so in total, i fixed the STEP files, updates the case, spent too long figuring out a .f3z file is nothing different from a .f3d file, and lost my sanity about halfway. I now have exams coming up, i am so cooked TT 
+(PS: sorry if the order of events is wrong, or if my english is ahh, my keyboard spacebar broke some time ago so i am using autohotkey to write this so sorry for any missing spaces, i should sleep im tired asf and will prob sleep for like 16 hours TTTTTTTTTTTTT)
+
+**Total time spent: 5h 30m**
+
+# November 28, 2026: Added customization
+
+![](https://fabricate.hackclub-assets.com/dce8a120cb1f44f7799ec7081d957eb2c8b7884f9c7659ab9f6291b5d0e6e364/image-png/image.png)
+Well so i added some silkscreen, a majority of the time was spent on me being indecisive and not really having an artistic hand TT. I didn't add any embossing or embedding because i really like just the plain design of the case and want it to be easily accessible to be printed by basically any 3D printer incase anyone decides to do so. I made sure to flip the silkscreen so it is printed on both sides so that is it visible correctly on both the areas. I didnt want the silkscreen to be on the nose, i just added it for some more or less fun and personalization
 
 **Total time spent: 2h**
