@@ -3,7 +3,7 @@ title: "SplitKB"
 github: "https://github.com/KRYPT0S2/ScrappyKB"
 description: "Split keyboard from following the guide"
 created_at: "2026-11-07"
-total_time: "37h 24m"
+total_time: "40h 24m"
 ---
 
 # November 8, 2026: Just followed the tutorial for a bit
@@ -141,3 +141,14 @@ alright so in total, i fixed the STEP files, updates the case, spent too long fi
 Well so i added some silkscreen, a majority of the time was spent on me being indecisive and not really having an artistic hand TT. I didn't add any embossing or embedding because i really like just the plain design of the case and want it to be easily accessible to be printed by basically any 3D printer incase anyone decides to do so. I made sure to flip the silkscreen so it is printed on both sides so that is it visible correctly on both the areas. I didnt want the silkscreen to be on the nose, i just added it for some more or less fun and personalization
 
 **Total time spent: 2h**
+
+# November 29, 2026: Filleting a bit
+
+![](https://fabricate.hackclub-assets.com/ec2d64e582a3db80761c369988f640fb465761da9e02069c11313ecb958ca63a/image-png/image.png)
+Wellllllllllll so fusion crashed when trying to select the bottom half for filleting
+So im going to Add a fillet of 1mm for the edge of the switchplate and 0.5 mm for the area near the USB port
+![](https://fabricate.hackclub-assets.com/deb105f835d3e99da23089112e8261ad0730236532b92570780299932a60e5ea/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/8b8b43011482a4cd1ebf0f37b29b33645eb5813fffe7145c5306bfb88405a71b/image-png/image.png)
+Along with 1.5mm fillets for the bottom of the case so it doesn't hurt when trying to grab it (i had to do it thrice for the assemblled step, case step, and once again because assemblled step crashed TT)
+
+**Total time spent: 3h**
