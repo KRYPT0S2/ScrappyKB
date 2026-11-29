@@ -150,5 +150,6 @@ So im going to Add a fillet of 1mm for the edge of the switchplate and 0.5 mm fo
 ![](https://fabricate.hackclub-assets.com/deb105f835d3e99da23089112e8261ad0730236532b92570780299932a60e5ea/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/8b8b43011482a4cd1ebf0f37b29b33645eb5813fffe7145c5306bfb88405a71b/image-png/image.png)
 Along with 1.5mm fillets for the bottom of the case so it doesn't hurt when trying to grab it (i had to do it thrice for the assemblled step, case step, and once again because assemblled step crashed TT)
+Also just some bugfixing in areas where the surface was unequal for some reason (Notably under the MCU)
 
 **Total time spent: 3h**
