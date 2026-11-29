@@ -36,8 +36,11 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 ### Enclosure and Switch Plate
 * Modeled in Fusion 360
 * Precise cutouts for rear USB-C ports and side power switch actuators
+* Proper filleting for optimized comfort 
 
-<img width="1204" height="848" alt="image" src="https://github.com/user-attachments/assets/0fb802af-3925-4c50-811b-8c6bbc0d4fbc" />
+<img width="752" height="604" alt="image" src="https://github.com/user-attachments/assets/fee9572a-f057-4157-95ad-6cefb15d9bbd" />
+<img width="1124" height="690" alt="image" src="https://github.com/user-attachments/assets/02454851-2c26-4de1-a9de-2693a2b43179" />
+
 
 
 ---
