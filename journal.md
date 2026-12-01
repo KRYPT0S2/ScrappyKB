@@ -142,7 +142,7 @@ Well so i added some silkscreen, a majority of the time was spent on me being in
 
 **Total time spent: 2h**
 
-# November 29, 2026: Filleting a bit
+# November 29, 2026: Filleting a bit And Polishing the case
 
 ![](https://fabricate.hackclub-assets.com/ec2d64e582a3db80761c369988f640fb465761da9e02069c11313ecb958ca63a/image-png/image.png)
 Wellllllllllll so fusion crashed when trying to select the bottom half for filleting
@@ -150,6 +150,9 @@ So im going to Add a fillet of 1mm for the edge of the switchplate and 0.5 mm fo
 ![](https://fabricate.hackclub-assets.com/deb105f835d3e99da23089112e8261ad0730236532b92570780299932a60e5ea/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/8b8b43011482a4cd1ebf0f37b29b33645eb5813fffe7145c5306bfb88405a71b/image-png/image.png)
 Along with 1.5mm fillets for the bottom of the case so it doesn't hurt when trying to grab it (i had to do it thrice for the assemblled step, case step, and once again because assemblled step crashed TT)
-Also just some bugfixing in areas where the surface was unequal for some reason (Notably under the MCU)
+Also just some bugfixing in areas where the surface was unequal for some reason (Notably under the MCU) 
+![](https://fabricate.hackclub-assets.com/80d5d21294df771fa3a89a697b6c25ab21dedb805f0c24e48bd40239a7808aab/image-png/image.png)
+
+Update: added the NERV logo on the top switchplate of the case, at the thinnest it is about 0.4mm so it should be fine
 
 **Total time spent: 3h**
