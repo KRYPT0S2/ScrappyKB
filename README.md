@@ -39,7 +39,8 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 * Proper filleting for optimized comfort 
 
 <img width="752" height="604" alt="image" src="https://github.com/user-attachments/assets/fee9572a-f057-4157-95ad-6cefb15d9bbd" />
-<img width="1124" height="690" alt="image" src="https://github.com/user-attachments/assets/02454851-2c26-4de1-a9de-2693a2b43179" />
+
+<img width="1106" height="738" alt="image" src="https://github.com/user-attachments/assets/63a87450-4b42-4d4f-854f-2619ebb9f15c" />
 
 
 
