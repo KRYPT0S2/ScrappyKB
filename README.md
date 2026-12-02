@@ -24,6 +24,7 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 * Reversable design
 * Key matrix diodes
 * B.Cu and F.cu GND copper plane
+<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/5439544a-4cac-49eb-bf4f-2319b17f3f0c" />
 
 <img width="776" height="532" alt="image" src="https://github.com/user-attachments/assets/86da1cf4-7d34-4084-b282-96231f207304" />
 
@@ -33,6 +34,8 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 
 <img width="1214" height="672" alt="image" src="https://github.com/user-attachments/assets/a5069094-2d93-416c-9d66-b1e311616216" />
 
+<img width="1450" height="694" alt="image" src="https://github.com/user-attachments/assets/38472507-e946-4cbd-88d5-53ea3dc33d9d" />
+
 ### Enclosure and Switch Plate
 * Modeled in Fusion 360
 * Precise cutouts for rear USB-C ports and side power switch actuators
@@ -41,6 +44,9 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 <img width="752" height="604" alt="image" src="https://github.com/user-attachments/assets/fee9572a-f057-4157-95ad-6cefb15d9bbd" />
 
 <img width="1106" height="738" alt="image" src="https://github.com/user-attachments/assets/63a87450-4b42-4d4f-854f-2619ebb9f15c" />
+
+<img width="1400" height="424" alt="image" src="https://github.com/user-attachments/assets/f1b49c10-8d5b-489a-b6d4-b35094bf0306" />
+
 
 
 
