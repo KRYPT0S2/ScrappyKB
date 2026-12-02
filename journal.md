@@ -3,7 +3,7 @@ title: "SplitKB"
 github: "https://github.com/KRYPT0S2/ScrappyKB"
 description: "Split keyboard from following the guide"
 created_at: "2026-11-07"
-total_time: "40h 24m"
+total_time: "43h 24m"
 ---
 
 # November 8, 2026: Just followed the tutorial for a bit
@@ -154,5 +154,15 @@ Also just some bugfixing in areas where the surface was unequal for some reason 
 ![](https://fabricate.hackclub-assets.com/80d5d21294df771fa3a89a697b6c25ab21dedb805f0c24e48bd40239a7808aab/image-png/image.png)
 
 Update: added the NERV logo on the top switchplate of the case, at the thinnest it is about 0.4mm so it should be fine
+
+**Total time spent: 3h**
+
+# December 2, 2026: Did as asked, added silica gel bumpers to BOM
+
+So i added the requested images and rechecked the BOM along with adding some silica gel bumpers i can attach to the bottom of the case so it doesn't slip away while typing
+![](https://fabricate.hackclub-assets.com/9d6a5d44111d81816d7e18ef3fc301b665167b437ded8db8b106db4a66efbfba/image-png/image.png)
+Attempted to add a .gitignore, also life update, exams started, i absolutely bombed my biology exam cuz they gave a massive syllabus with ONE holiday in between, so i wont be as active as before and also why i almost lost my streak today and am making a journal so late
+(Please add a multiplier or smth for keeping the streak TT) 
+well so it should be fine now
 
 **Total time spent: 3h**
