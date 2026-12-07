@@ -58,16 +58,15 @@ I majorly made this just for fun and to get back into making hardware, i used Ki
 
 | Sr.no | Name | Footprint | Amt | Source | Unit Price (INR) | Total (INR) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Pro Micro nRF52840 (Type-C / nice!nano v2 pinout) | 24-Pin ProMicro THT | 2 | [Robu.in](https://robu.in/product/promicro-nrf52840-development-board/) | ₹889.00 | ₹1,778.00 |
-| 2 | 1N4148 Fast Switching Diodes | DO-35 Axial THT | 68 | [Robu.in](https://robu.in/product/1n4148-1w-zener-diode-pack-of-50/) | ₹1.05 | ₹71.40 |
-| 3 | 2.54mm 1×40 Male Breakaway Header Strip | 2.54mm Pitch | 2 | [Robu.in](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/) | ₹9.00 | ₹18.00 |
-| 4 | MSK12C02-HB Horizontal SMD Slide Switch (SPDT) | SMD (C128955) | 2 | [Robu.in](https://robu.in/product/msk12c02-hb-shou-han-horizontal-attachment-50ma-single-pole-double-throw-spdt-12v-10000-times-black-smd-slide-switches-rohs/) | ₹9.00 | ₹18.00 |
-| 5 | EasyMech SS 304 M2 × 10mm CSK Philips Screws (25 pcs) | M2 × 10mm | 1 pack | [Robu.in](https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m2-x-10-mm-bolt-25-pcs/) | ₹123.00 | ₹123.00 |
-| 6 | KP-401230 3.7V 300mAh LiPo Rechargeable Battery (4mm) *(Incl. 18% GST)* | 2-wire leads | 2 | [ElectronicsComp.com](https://www.electronicscomp.com/3.7v-300mah-lipo-battery-model-401230-india) | ₹171.10 | ₹342.20 |
-| 7 | Gateron Milky Yellow Pro Linear Switches (5-Pin, 10-pack, 5% off 5+) | MX 5-Pin PCB Mount | 7 packs | [Meckeys.com](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-mechanical-pro-switch-5pin/?attribute_pa_switch-variation=pro-milky-yellow) | ₹189.05 | ₹1,323.35 |
-| 8 | Blank XDA PBT Keycaps (1u, Set of 5, Black, 10% off 10+) | MX Stem | 14 sets | [Meckeys.com](https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-xda-keycaps-1u/?attribute_pa_keycap-theme=black) | ₹125.10 | ₹1,751.40 |
-| 9 | Bondwet Round Adhesive Silicone Bumper Pads (3×8mm, Clear, 20 pcs) | 3mm × 8mm Adhesive | 1 pack | [Amazon.in](https://www.amazon.in/Bondwet-Adhesive-Bumpers-Cabinet-Stopper/dp/B0GYRMRD98?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A16PUIM6I5DUWY) | ₹169.00 | ₹169.00 |
-| 10 | Custom Split Keyboard PCBs (159mm × 110mm, 2-layer) | Custom FR4 (5 pcs) | 1 order | [JLCPCB.com](https://jlcpcb.com/) | ₹1,152.83 | ₹1,152.83 |
-| 11 | 3D Printed Case & 1.5mm Switch Plates | PLA / PETG (~120g) | 1 set | printing legion / self | ₹0.00 | ₹0.00 |
-| 12 | Shipping & Courier Charges (JLCPCB $11.47 + ElectronicsComp ₹49) | Flat Rate | 1 | Various | ₹1,115.37 | ₹1,115.37 |
-| **13** | **Total** | **Full Project Cost** | **—** | **—** | **—** | **₹7,862.55** |
+| 1 | Pro Micro nRF52840 (Type-C / nice!nano v2 pinout, incl. headers) | 24-Pin ProMicro THT | 2 | [Robu.in](https://robu.in/product/promicro-nrf52840-development-board/) | ₹889.00 | ₹1,778.00 |
+| 2 | 1N4148 Fast Switching Diodes *(68 used + 12 spares)* | DO-35 Axial THT | 80 | [Robu.in](https://robu.in/product/1n4148-1w-zener-diode-pack-of-50/) | ₹1.00 | ₹80.00 |
+| 3 | MSK12C02-HB Horizontal SMD Slide Switch (SPDT) *(2 used + 2 spares)* | SMD (C128955) | 4 | [Robu.in](https://robu.in/product/msk12c02-hb-shou-han-horizontal-attachment-50ma-single-pole-double-throw-spdt-12v-10000-times-black-smd-slide-switches-rohs/) | ₹8.00 | ₹32.00 |
+| 4 | EasyMech SS 304 M2 × 10mm CSK Philips Screws (25 pcs) | M2 × 10mm | 1 pack | [Robu.in](https://robu.in/product/easymech-ss-304-csk-countersunk-philips-head-m2-x-10-mm-bolt-25-pcs/) | ₹69.00 | ₹69.00 |
+| 5 | 3.7V 300mAh LiPo Rechargeable Battery (Pack of 2, 32×20×6mm) | 2-wire leads | 1 pack (2 pcs) | [Amazon.in](https://www.amazon.in/dp/B0CYQ6H8FW) | ₹275.00 | ₹275.00 |
+| 6 | Gateron KS-3X1 Milky Yellow Pro Linear Switches (5-Pin, 10-pack) | MX 5-Pin PCB Mount | 7 packs | [StacksKB.com](https://stackskb.com/store/gateron-ks-3x1p-pro-yellows/) | ₹190.00 | ₹1,330.00 |
+| 7 | 1.8mm Thick XDA Blank 108 PBT Keycaps (90× 1u) | MX Stem | 1 set | [CuriosityCaps.in](https://curiositycaps.in/products/108-blank-thick-xda-pbt-keycaps?variant=50005998043417&country=IN&currency=INR) | ₹1,299.00 | ₹1,299.00 |
+| 8 | Adhesive Silicone Bumper Pads (3×8mm, Clear, 20 pcs) | 3mm × 8mm Adhesive | 1 pack | [Amazon.in](https://www.amazon.in/) | ₹169.00 | ₹169.00 |
+| 9 | Custom Split Keyboard PCBs (159mm × 110mm, 2-layer, reversible) | Custom FR4 (5 pcs) | 1 order | [JLCPCB.com](https://jlcpcb.com/) | ₹1,148.61 | ₹1,148.61 |
+| 10 | 3D Printed Case & 1.5mm Switch Plates | PLA / PETG (~120g) | 1 set | printing legion / self | ₹0.00 | ₹0.00 |
+| 11 | Shipping & Courier Charges (JLCPCB $11.47 + StacksKB ₹100 + Amazon ₹40) | Flat Rate | 1 | Various | ₹1,203.63 | ₹1,203.63 |
+| **12** | **Total** | **Full Project Cost** | **—** | **—** | **—** | **₹7,384.24** |
